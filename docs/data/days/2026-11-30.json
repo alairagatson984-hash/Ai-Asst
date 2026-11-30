@@ -19,5 +19,18 @@
     "BOJ Gov Ueda spoke Sun 29 Nov at 17:05 PT, so it blocks nothing in today's window. No red-folder USD or GBP events today; ISM Manufacturing is tomorrow (Tue 1 Dec)."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-11-30T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web sources only gave morning snapshots (several disagree by 30-40 pips). No intraday M5/M15 data was found for the 6:00am-2:00pm PT window, and no report of the actual Canada Q3 GDP print or the USD/CAD reaction. So no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: The two red-folder releases (EUR German CPI, CAD Q3 GDP) were treated as blocks even though their times were unconfirmed. Morning reports had the dollar firm, near a 20-month high. EUR/USD was around 1.0895-1.0935, below 1.1000 and testing the 1.0880-1.0920 floor flagged in Friday's review. GBP/USD was around 1.3030-1.3090. USD/JPY was flat near 159.5, under the 160.00 intervention zone. Without a chart there was no evidence to grade, so standing aside on the plan was right.",
+      "Improve tomorrow: Tuesday 1 Dec has US ISM Manufacturing (red folder, blocks USD pairs before release). Watch EUR/USD at 1.0880-1.0920 (a close below with displacement would be the first real break in a week) and 1.1000 above. Watch USD/JPY at 160.00 (spikes there may be intervention, not valid breaks) and GBP/USD at 1.3030. This is the sixth calendar-only day in a row. Add a chart or log the Asian range and prior-day high/low for the 7 majors, so the plan has levels to grade.",
+      "Most profit: With no plan setups, the plan's result today was 0R. If the EUR/USD floor near 1.0880-1.0920 broke during the session, an Opening Range signal there in the dollar's direction would have been the best candidate. Without intraday data that can't be confirmed. Paste any trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart, so there was no evidence to grade a break and retest. Price data for the session is too thin to say whether any pair broke and retested by the rules, so no hindsight grade is given. If trades were taken from the Opening Range tab, paste them in and the execution audit will be added."
+  }
 }
