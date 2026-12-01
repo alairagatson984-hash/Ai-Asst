@@ -48,5 +48,18 @@
     "No red-folder GBP, JPY, CHF, CAD or NZD events found for today."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-01T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web reports give session highs/lows and a few time-stamped prices, but no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: The news filter was right to block all USD pairs before the 7:00am PT ISM + JOLTS release. EUR/USD rallied to about 1.0925 in Europe after a soft Eurozone flash HICP, was back near 1.0889 just before the release (6:57am PT), and then fell after ISM (55.4 vs 55.0 forecast) and a hot JOLTS print. Later reports put it near 1.0871, which some called its lowest since April 2025. The dollar index hit a fresh 20-month high near 104.68. An entry ahead of the release would have been caught in that swing.",
+      "Improve tomorrow: EUR/USD appears to have traded below the 1.0880-1.0920 floor flagged in the last two reviews after the US data. Whether that was a clean close with displacement and a retest that held can't be confirmed from web data. Tomorrow, treat 1.0880 as the level to watch from below (a retest that rejects it would be a short candidate) and 1.0925 (today's high) as resistance. USD/JPY sat at 159.6-159.8 under 160.00; spikes there may be intervention, not valid breaks. AUD Q3 GDP at 4:30pm PT tonight may move AUD/USD in the Asian range. This is the seventh calendar-only day in a row: add a chart or log the Asian range and prior-day high/low for the 7 majors so the plan has levels to grade.",
+      "Most profit: With no plan setups, the plan's result today was 0R. The best candidate was a post-7:00am EUR/USD short in the dollar's direction if 1.0880 broke and retested; an Opening Range signal there would have been the one to take. Without intraday data that can't be confirmed. Paste any trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart, so there was no evidence to grade a break and retest, and the USD data at 7:00am PT blocked every major until the release. After the release EUR/USD likely broke the 1.0880 floor, but price data is too thin to say whether it retested by the rules or what grade it would have been, so no hindsight grade is given. If trades were taken from the Opening Range tab, paste them in and the execution audit will be added."
+  }
 }
