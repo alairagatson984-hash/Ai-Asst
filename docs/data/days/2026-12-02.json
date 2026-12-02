@@ -22,5 +22,18 @@
     "No red-folder EUR, GBP, JPY, CAD or NZD events found for today. US ISM Services is listed for Thu 3 Dec, not today."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-02T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web reports give a few levels and highs/lows, and some of them disagree with each other, but there are no M5/M15 candles for 6:00am-2:00pm PT. So no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: The news filter was right to block USD pairs until the 5:15am PT ADP release. ADP came in at 76K vs about 80K expected, but the dollar still firmed: the dollar index hit about 104.82, a new 21-month high. Standing aside before the release and only looking again after it was correct.",
+      "Improve tomorrow: Two levels gave way today. (1) EUR/USD was reported at a fresh 20-month low near 1.0835, below the 1.0880 level flagged yesterday. Treat 1.0880 as resistance from below and today's low as the next level. A retest of 1.0880 that rejects would be a short candidate. (2) USD/JPY was reported above 160.00, up to a four-month high near 161.46. That is the zone where Japan is expected to defend the yen, so a sudden drop there may be intervention, not a valid break. GBP/USD sat near 1.3000-1.3030, just above its one-year low near 1.3010. A close below 1.3000 tomorrow is worth grading. US ISM Services is on Thursday, so check the calendar. This is the eighth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low for the 7 majors, so the plan has levels to grade.",
+      "Most profit: With no plan setups, the plan's result today was 0R. The trades in the dollar's direction (EUR/USD short below 1.0880, GBP/USD near its lows, USD/JPY long above 160) were the likely candidates. Without intraday candles, it can't be confirmed whether any of them retested by the rules. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart, so there was no evidence to grade a break and retest, and ADP at 5:15am PT blocked every USD pair before the release. After the release, EUR/USD and USD/JPY both traded through levels named in yesterday's review (1.0880 and 160.00). Price data is too thin to say whether either one retested by the rules or what grade it would have been, so no hindsight grade is given. USD/JPY above 160 would carry intervention risk anyway."
+  }
 }
