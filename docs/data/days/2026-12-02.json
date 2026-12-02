@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-02T05:00:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "05:15",
+      "currency": "USD",
+      "event": "ADP Non-Farm Employment Change (Nov) (08:15 ET per aggregator calendars; not confirmed with ADP)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "05:15 PT USD ADP employment: blocks EUR_USD, GBP_USD, USD_JPY, USD_CHF, AUD_USD, USD_CAD, NZD_USD before release. It lands just before the window, so USD pairs can requalify after it.",
+    "Already out before today in PT: CHF CPI (Tue 23:30 PT) and AUD Q3 GDP (Tue 16:30 PT). No block today; check the CHF and AUD pairs for leftover volatility.",
+    "No red-folder EUR, GBP, JPY, CAD or NZD events found for today. US ISM Services is listed for Thu 3 Dec, not today."
+  ],
+  "watchFor": [],
+  "review": null
+}
