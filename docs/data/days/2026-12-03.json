@@ -21,5 +21,18 @@
     "No red-folder EUR, GBP, JPY, CHF, AUD, CAD or NZD events found for today. Lagarde (ECB) is listed around 01:00 PT and US jobless claims at 05:30 PT, both medium impact, so they don't block."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-03T14:16:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web reports give closing-ish levels and a few highs and lows, but there are no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: The news filter was right to block every USD pair until the 7:00am PT ISM Services release. ISM came in at 55.8 vs about 54.5 expected (prices paid eased to 68.5, employment contracted), and the dollar index rose about 0.2% to roughly 105.06, a fresh 20-month high. Waiting for the release and only looking again after it was correct.",
+      "Improve tomorrow: Two levels named in yesterday's review gave way. (1) GBP/USD was reported breaking below 1.3000 to around 1.2980 after peaking near 1.3018, which also takes out the 2026 low near 1.3010. Tomorrow, treat 1.3000-1.3010 as resistance from below: a retest that rejects with a candle trigger would be a short candidate. (2) EUR/USD fell to about 1.0818, a sixth straight daily loss, below yesterday's low near 1.0835. Treat 1.0835 and 1.0880 as resistance above. Friday has US payrolls (NFP) at 5:30am PT, which will block every USD pair before the release, so check the calendar early. This is the ninth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low for the 7 majors, so the plan has levels to grade.",
+      "Most profit: With no plan setups, the plan's result today was 0R. The moves that would have paid ran with the dollar after ISM (GBP/USD short through 1.3000, EUR/USD short toward 1.0818). Without intraday candles, it can't be confirmed whether either broke and retested by the rules or what R it would have given. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels, so there was no evidence to grade a break and retest, and ISM Services at 7:00am PT blocked every USD pair before the release. After the release, GBP/USD broke the 1.3000 level and EUR/USD broke below yesterday's 1.0835 low. Price data is too thin to say whether either one retested by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
