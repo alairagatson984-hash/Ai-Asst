@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T05:00:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "07:00",
+      "currency": "USD",
+      "event": "ISM Services PMI (Nov) (10:00 ET; impact rating differs between calendars, treated as red folder)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "07:00 PT USD ISM Services PMI: blocks EUR_USD, GBP_USD, USD_JPY, USD_CHF, AUD_USD, USD_CAD, NZD_USD before release. USD pairs can requalify after it if the retest still holds.",
+    "No red-folder EUR, GBP, JPY, CHF, AUD, CAD or NZD events found for today. Lagarde (ECB) is listed around 01:00 PT and US jobless claims at 05:30 PT, both medium impact, so they don't block."
+  ],
+  "watchFor": [],
+  "review": null
+}
