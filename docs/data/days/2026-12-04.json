@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T04:56:13-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "Non-Farm Employment Change (Nov)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "Unemployment Rate (Nov)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "Average Hourly Earnings m/m (Nov)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "CAD",
+      "event": "Employment Change (Nov)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "CAD",
+      "event": "Unemployment Rate (Nov)",
+      "impact": "high"
+    },
+    {
+      "time": "07:00",
+      "currency": "USD",
+      "event": "Prelim UoM Consumer Sentiment (Dec) (red folder in some calendars only, treated as red)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "05:30 PT USD Non-Farm Payrolls, Unemployment Rate and Average Hourly Earnings: block EUR_USD, GBP_USD, USD_JPY, USD_CHF, AUD_USD, USD_CAD, NZD_USD before release.",
+    "05:30 PT CAD Employment Change and Unemployment Rate: block USD_CAD, EUR_CAD, GBP_CAD, CAD_JPY, CAD_CHF, AUD_CAD, NZD_CAD before release. USD_CAD gets both jobs reports at the same time.",
+    "07:00 PT USD Prelim UoM Consumer Sentiment: blocks EUR_USD, GBP_USD, USD_JPY, USD_CHF, AUD_USD, USD_CAD, NZD_USD before release (not every calendar rates it red).",
+    "After the releases, a setup can requalify if the break and retest still holds by the rules.",
+    "No red-folder EUR, GBP, JPY, CHF, AUD or NZD events found for today."
+  ],
+  "watchFor": [],
+  "review": null
+}
