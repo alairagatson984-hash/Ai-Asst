@@ -54,5 +54,18 @@
     "No red-folder EUR, GBP, JPY, CHF, AUD or NZD events found for today."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-04T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web reports give a few intraday levels but no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: The news filter was right to block every USD pair (and USD/CAD twice over) until the 5:30am PT jobs reports. US payrolls fell by 6K against about +90K expected (October revised down to 144K, unemployment 4.0%), while Canada added 23.9K jobs with unemployment down to 6.4%. The dollar index slipped from a 21-month high near 105.31 to about 104.80. A trade placed before the release would have been a coin flip into a big surprise.",
+      "Improve tomorrow: Yesterday's levels were tested from the other side. EUR/USD made a new low near 1.0789, then bounced to 1.0860 after NFP and traded around 1.0837, back above the 1.0835 level, ending a six-day losing streak. GBP/USD rallied back to test 1.3000 from below. USD/CAD fell to about 1.4185-1.4210 support, and USD/JPY eased to about 160.5. Reports said risk aversion (an AI-led stock selloff) put a floor under the dollar, so the reversal may not hold. On Monday, watch whether EUR/USD holds above 1.0835 and whether GBP/USD closes back above 1.3000 or rejects it, and whether USD/CAD breaks 1.4185. This was the tenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low for the 7 majors, so the plan has levels to grade.",
+      "Most profit: With no plan setups, the plan's result today was 0R. The post-NFP moves ran against the dollar (EUR/USD up to 1.0860, GBP/USD to 1.3000, USD/CAD down to about 1.4200). Without intraday candles, it can't be confirmed whether any of them broke and retested by the rules or what R it would have given. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels to grade, and the 5:30am PT US and Canadian jobs reports blocked every USD pair right before the window. After the release, the dollar reversed lower: EUR/USD reclaimed 1.0835, GBP/USD tested 1.3000 from below and USD/CAD fell toward 1.4185-1.4200. Price data is too thin to say whether any of these retested by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
