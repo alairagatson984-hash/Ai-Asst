@@ -27,5 +27,18 @@
     "20:30 PT AUD RBA Press Conference: blocks new entries on all AUD pairs before it starts."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-07T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web reports for today are thin and partly from automated sites. They give a EUR/USD day range but no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Standing aside without levels was right. The only red-folder events today were the RBA decision (7:30pm PT) and press conference (8:30pm PT), after the window, so the news filter didn't block anything in the session. Without a chart there was simply nothing to grade.",
+      "Improve tomorrow: Friday's post-NFP dollar weakness carried into Monday. Web reports put EUR/USD in a 1.0819-1.0880 range, last around 1.0865-1.0870 (up about 0.4%), with the dollar index easing to about 104.63. So EUR/USD held above Friday's 1.0835 level, and 1.0860 (Friday's post-NFP high) is now the level to watch. Whether today's push through 1.0860 closed and retested by the rules can't be confirmed from these sources. Tomorrow: AUD pairs are blocked until the RBA decision tonight (7:30pm PT) and press conference (8:30pm PT). Re-check AUD/USD only once the rules are met again after the release. Watch EUR/USD at 1.0860/1.0880, GBP/USD at 1.3000, and USD/CAD at 1.4185. Reports also mention a Fed decision this week, so check the calendar for its date. This was the eleventh calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low for the 7 majors, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. The dollar kept easing (EUR/USD up about 0.4%), but without intraday candles there's no way to say whether a rule-based break and retest formed or what R it would have paid. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels to grade. EUR/USD traded about 1.0819-1.0880 and closed the session near 1.0865-1.0870, above Friday's 1.0835 level. The price data is too thin (no M5/M15 candles, and several sources are unverified automated sites) to say whether EUR/USD or any other major broke and retested by the rules, or what grade it would have been, so no hindsight grade is given."
+  }
 }
