@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T04:58:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "19:30",
+      "currency": "AUD",
+      "event": "RBA Cash Rate Decision & Rate Statement",
+      "impact": "high"
+    },
+    {
+      "time": "20:30",
+      "currency": "AUD",
+      "event": "RBA Press Conference",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "19:30 PT AUD RBA Cash Rate Decision: blocks new entries on AUD_USD, AUD_JPY, AUD_CAD, AUD_NZD, AUD_CHF, EUR_AUD, GBP_AUD before release.",
+    "20:30 PT AUD RBA Press Conference: blocks new entries on all AUD pairs before it starts."
+  ],
+  "watchFor": [],
+  "review": null
+}
