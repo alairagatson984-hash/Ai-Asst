@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T04:58:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "No red-folder events confirmed for today (PT). The RBA decision came out Monday at 7:30pm PT. US trade balance and revised productivity at 5:30am PT are not high impact, so they block nothing. The Fed (Wed 11:00am PT) and BoC (Wed 6:45am PT) are tomorrow."
+  ],
+  "watchFor": [],
+  "review": null
+}
