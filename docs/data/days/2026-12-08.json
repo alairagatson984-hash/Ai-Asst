@@ -13,5 +13,18 @@
     "No red-folder events confirmed for today (PT). The RBA decision came out Monday at 7:30pm PT. US trade balance and revised productivity at 5:30am PT are not high impact, so they block nothing. The Fed (Wed 11:00am PT) and BoC (Wed 6:45am PT) are tomorrow."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-08T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules. No red-folder events fell in the window, so the news filter blocked nothing.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web reports for today are thin and some conflict: EUR/USD is quoted around 1.0848-1.0874 (one report says down about 0.2%), but there are no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Standing aside without levels was right. Today was a quiet pre-Fed session: the dollar held firm (DXY reported around 104.6-104.9) and the majors mostly stalled. EUR/USD gave back some of Monday's gain, GBP/USD sat right on 1.3000 (about 1.2998-1.3004), and USD/JPY held around 160.3-160.5.",
+      "Improve tomorrow: Wednesday has two red-folder events. The BoC decision at 6:45am PT blocks USD/CAD until the release, and the Fed decision at 11:00am PT blocks every USD pair (all 7 majors) until then. A setup can only requalify after each release if the break and retest still hold by the rules. Watch EUR/USD at 1.0860/1.0880 (the reported 1.0848 trade suggests price slipped back below 1.0860), GBP/USD at 1.3000 (UOB sees 1.2975-1.3020), USD/CAD at 1.4185 and USD/JPY at 160.00/161.00. This was the twelfth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low for the 7 majors, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. Pairs stalled in tight ranges ahead of the Fed, and without intraday candles there's no way to say whether a rule-based break and retest formed or what R it would have paid. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels to grade, and the majors mostly stalled before Wednesday's Fed decision. EUR/USD was reported around 1.0848-1.0874, so it may have slipped back below the 1.0860 level flagged yesterday, but the price data is too thin (no M5/M15 candles, and sources conflict) to say whether EUR/USD or any other major broke and retested by the rules, or what grade it would have been, so no hindsight grade is given."
+  }
 }
