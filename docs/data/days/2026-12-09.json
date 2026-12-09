@@ -22,5 +22,18 @@
     "RBNZ decision already came out Tuesday 5:00pm PT, so it blocks nothing today."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-09T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules. The news filter was set up correctly: the BoC decision (6:45am PT) blocked CAD pairs and the FOMC decision (11:00am PT) blocked all 7 majors until the release.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal. Web reports give headline moves only, with no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Standing aside without levels was right on a two-central-bank day. The BoC hiked 25bp to 2.75% but dropped its hint of more hikes, and USD/CAD jumped from about 1.4226 to about 1.4293-1.4302 (up about 0.3%) by 9:00am PT. The Fed hiked 25bp to 4.00-4.25%, unanimously, and the dots point to more hikes in 2027. The dollar first rallied, then gave some of it back. Moves like these are news spikes, not clean breaks and retests.",
+      "Improve tomorrow: USD/CAD broke well above the 1.4185 level flagged on Tuesday and is now around 1.4290-1.4300; watch whether it holds above 1.4226 (the pre-BoC price) or snaps back. The DXY sits near 104.7, just under 105.00 and last Friday's 105.31 high (its highest since March 2025), so a close above 105.31 would be the dollar breakout to watch across the majors. This was the thirteenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low for the 7 majors, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. USD/CAD was the only pair with a clear directional move (about +70 pips after the BoC), but it came as a news spike and there are no intraday candles to show whether a rule-based retest followed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels, and both big moves (USD/CAD after the BoC, the dollar after the Fed) came out of red-folder releases that the news filter blocked until they were out. USD/CAD did break above Tuesday's 1.4185 level, but the price data is too thin (no M5/M15 candles) to say whether it retested 1.4185 or 1.4226 by the rules after the release, or what grade it would have been, so no hindsight grade is given."
+  }
 }
