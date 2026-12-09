@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T04:55:56-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    { "time": "06:45", "currency": "CAD", "event": "BoC Rate Decision (and Monetary Policy Report)", "impact": "high" },
+    { "time": "07:30", "currency": "CAD", "event": "BoC Press Conference", "impact": "high" },
+    { "time": "11:00", "currency": "USD", "event": "FOMC Statement, Rate Decision and Projections", "impact": "high" },
+    { "time": "11:30", "currency": "USD", "event": "FOMC Press Conference", "impact": "high" }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "6:45am PT BoC rate decision: blocks USD/CAD (and any CAD pair) until the release.",
+    "7:30am PT BoC press conference: keeps CAD pairs blocked until it starts; requalify only if the break and retest still hold after.",
+    "11:00am PT FOMC decision: blocks every USD pair (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until the release.",
+    "11:30am PT FOMC press conference: keeps USD pairs blocked until it starts.",
+    "RBNZ decision already came out Tuesday 5:00pm PT, so it blocks nothing today."
+  ],
+  "watchFor": [],
+  "review": null
+}
