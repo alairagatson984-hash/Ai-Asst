@@ -6,11 +6,36 @@
     "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
   },
   "calendar": [
-    { "time": "00:30", "currency": "CHF", "event": "SNB Policy Rate Decision and Monetary Policy Assessment (already released)", "impact": "high" },
-    { "time": "01:00", "currency": "CHF", "event": "SNB Press Conference (time unconfirmed, usually 30 min after the decision)", "impact": "high" },
-    { "time": "05:30", "currency": "USD", "event": "CPI m/m and Core CPI m/m (November)", "impact": "high" },
-    { "time": "05:30", "currency": "USD", "event": "Unemployment Claims (high on some calendars, medium on others)", "impact": "high" },
-    { "time": "23:00", "currency": "GBP", "event": "GDP m/m (October), out tonight PT / Fri 7:00am UK", "impact": "high" }
+    {
+      "time": "00:30",
+      "currency": "CHF",
+      "event": "SNB Policy Rate Decision and Monetary Policy Assessment (already released)",
+      "impact": "high"
+    },
+    {
+      "time": "01:00",
+      "currency": "CHF",
+      "event": "SNB Press Conference (time unconfirmed, usually 30 min after the decision)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "CPI m/m and Core CPI m/m (November)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "Unemployment Claims (high on some calendars, medium on others)",
+      "impact": "high"
+    },
+    {
+      "time": "23:00",
+      "currency": "GBP",
+      "event": "GDP m/m (October), out tonight PT / Fri 7:00am UK",
+      "impact": "high"
+    }
   ],
   "levels": [],
   "setups": [],
@@ -22,5 +47,18 @@
     "One calendar lists a BoC rate decision today; the BoC decided yesterday (Wed 6:45am PT), so that listing looks wrong and blocks nothing."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-10T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so no rule was broken. The news filter was set correctly: US CPI and jobless claims (5:30am PT) blocked all 7 majors until the release, and the SNB decision was already out before the window.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA and no trades have been pasted from the Journal. Web reports give headline moves only, with no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Standing aside without levels was right on a CPI plus SNB day. CPI came in as expected (headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y). The dollar first dipped, then turned sharply higher: reports put the DXY back above 105, near 105.3-105.5, close to last Friday's 105.31 high. Whipsaw at the release is exactly what the news filter is for.",
+      "Improve tomorrow: USD/CHF is the pair to watch. The SNB held at 0% and the pair rallied from about 0.8511 to about 0.8570-0.8580, with later reports near 0.8656 (up over 1%); next upside talk is 0.8680. Watch whether it holds above 0.8570-0.8600 on a retest. GBP/USD was pushed below 1.3000; tonight's UK GDP (11:00pm PT) blocks GBP entries until it's out. If the DXY closes above 105.31, that is the dollar breakout to watch across the majors. This was the fourteenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. USD/CHF had the biggest directional move (roughly +100 pips or more), with GBP/USD below 1.3000 second, but there are no intraday candles to show whether a rule-based retest followed, so no R is claimed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels, and the day's moves (dollar strength after CPI, USD/CHF after the SNB hold) came out of red-folder releases. USD/CHF clearly broke above 0.8570 and likely 0.8600, and GBP/USD broke below 1.3000, but the price data is too thin (no M5/M15 candles, and USD/CHF figures differ between sources) to say whether either retested by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
