@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T04:58:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    { "time": "00:30", "currency": "CHF", "event": "SNB Policy Rate Decision and Monetary Policy Assessment (already released)", "impact": "high" },
+    { "time": "01:00", "currency": "CHF", "event": "SNB Press Conference (time unconfirmed, usually 30 min after the decision)", "impact": "high" },
+    { "time": "05:30", "currency": "USD", "event": "CPI m/m and Core CPI m/m (November)", "impact": "high" },
+    { "time": "05:30", "currency": "USD", "event": "Unemployment Claims (high on some calendars, medium on others)", "impact": "high" },
+    { "time": "23:00", "currency": "GBP", "event": "GDP m/m (October), out tonight PT / Fri 7:00am UK", "impact": "high" }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "12:30am PT SNB decision and 1:00am press conference: already out before the window, so they block nothing now; USD/CHF can requalify if a break and retest holds by the rules.",
+    "5:30am PT US CPI (and jobless claims): blocks every USD pair (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until the release.",
+    "11:00pm PT UK GDP: blocks GBP/USD (and any GBP pair) for overnight entries until the release; it is after today's window.",
+    "One calendar lists a BoC rate decision today; the BoC decided yesterday (Wed 6:45am PT), so that listing looks wrong and blocks nothing."
+  ],
+  "watchFor": [],
+  "review": null
+}
