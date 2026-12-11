@@ -21,5 +21,18 @@
     "No US red-folder release confirmed for today. A US PPI release could not be confirmed or ruled out, so check the calendar for a 5:30am PT USD item before trading USD pairs."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-11T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so no rule was broken. The news filter was set correctly: UK GDP (11:00pm PT Thursday) was already out before the 6:00am PT window, so GBP pairs were free to requalify.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA and no trades have been pasted from the Journal. Web reports give headline levels only, with no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded. The plan's open question about a 5:30am PT US PPI release was not settled by any source found today."
+    ],
+    "lessons": [
+      "Repeat: Standing aside without levels was right. UK October GDP missed (0.0% m/m vs 0.1% expected; manufacturing -0.4%), and sterling stayed heavy, but there were no plan levels to measure a break and retest against.",
+      "Improve tomorrow: GBP/USD is the pair to watch next week. It extended Thursday's break below 1.3000 to around 1.2897-1.2920, reported as a 20-month low, and reports were mixed on whether it bounced late (one had it near 1.2911). A retest of 1.3000 from below would be the short to grade; next week's BoE decision will block GBP entries before its release. Keep watching USD/CHF above 0.8570-0.8600 from Thursday's SNB move. This was the fifteenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. GBP/USD's push toward 1.29 was the clearest directional move, but there are no intraday candles to show whether a rule-based retest of 1.3000 or the Asian low followed, so no R is claimed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels. GBP/USD clearly traded below 1.3000 and on to about 1.29 after the weak UK GDP, but the price data is too thin (no M5/M15 candles, and reported levels differ by source and time of day) to say whether it broke and retested a level by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
