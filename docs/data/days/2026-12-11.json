@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T05:00:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "23:00",
+      "currency": "GBP",
+      "event": "GDP m/m (October) and Goods Trade Balance, already released Thu 11:00pm PT / Fri 7:00am UK",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "11:00pm PT (Thu) UK GDP: already out before today's window, so it blocks nothing now; GBP pairs can requalify if a break and retest holds by the rules.",
+    "No US red-folder release confirmed for today. A US PPI release could not be confirmed or ruled out, so check the calendar for a 5:30am PT USD item before trading USD pairs."
+  ],
+  "watchFor": [],
+  "review": null
+}
