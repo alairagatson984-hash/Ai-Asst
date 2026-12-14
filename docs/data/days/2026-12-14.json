@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T04:58:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "15:50",
+      "currency": "JPY",
+      "event": "BoJ Tankan large manufacturers index (Q4), already released Sun 3:50pm PT / Mon 8:50am Tokyo",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "CAD",
+      "event": "CPI m/m and y/y (November)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "3:50pm PT (Sun) Japan Tankan: already out before today's window, so it blocks nothing now; JPY pairs can requalify if a break and retest holds by the rules.",
+    "5:30am PT Canada CPI: blocks new entries on CAD pairs (USD/CAD and other CAD crosses) until it is released.",
+    "No US red-folder release found for today (US PPI is Tuesday, retail sales Wednesday). Check the live calendar before trading USD pairs."
+  ],
+  "watchFor": [],
+  "review": null
+}
