@@ -28,5 +28,18 @@
     "No US red-folder release found for today (US PPI is Tuesday, retail sales Wednesday). Check the live calendar before trading USD pairs."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-14T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so no rule was broken. The news filter was set correctly: Canada CPI at 5:30am PT blocked CAD pairs until the release, and the Tankan (Sun 3:50pm PT) was already out before the window.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA and no trades have been pasted from the Journal. Web reports give headline levels only, with no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Blocking CAD pairs until 5:30am PT was right. Canada November CPI came in soft (2.4% y/y vs 2.6% expected, down from 3.1%), and USD/CAD jumped from about 1.4407 to 1.4428 on the release, a fast spike that the filter kept us out of until it printed.",
+      "Improve tomorrow: USD/CAD is the pair to watch. It is pressing 20-21-month highs around 1.4400-1.4430, with 1.4400 as the level to grade a long on a retest from above. USD/JPY sat near 161.35-161.50 after a strong Tankan (+27 vs +26), but intervention risk and the BoJ decision on Thursday/Friday make JPY pairs news-heavy this week. US PPI is due Tuesday, so check the 5:30am PT calendar before trading USD pairs. This was the sixteenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. The cleanest move was USD/CAD higher after the CPI miss, but there are no intraday candles to show whether a rule-based retest of 1.4400 followed after 6:00am PT, so no R is claimed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels. USD/CAD broke higher after the soft Canada CPI (about 1.4407 to 1.4428) and USD/JPY stayed range-bound near 161.4-161.5 after the Tankan, but the price data is too thin (no M5/M15 candles, and reported levels differ by source and time) to say whether either pair broke and retested a level by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
