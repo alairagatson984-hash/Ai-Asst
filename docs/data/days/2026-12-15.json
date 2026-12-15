@@ -34,5 +34,18 @@
     "5:30am PT US PPI: blocks new entries on all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until it is released."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-15T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so no rule was broken. The news filter was set correctly: EUR pairs were blocked for the ZEW, and all USD pairs were blocked until US PPI came out at 5:30am PT.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA and no trades have been pasted from the Journal. Web reports give headline levels only, with no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Blocking EUR and USD pairs until the ZEW and PPI releases was right. German ZEW fell to -38.1 from -33.2 (worse than expected), and November PPI was mixed with a hot core reading (0.4% m/m vs 0.2% expected). EUR/USD dipped to about 1.0722, its lowest since March 2025, before recovering to about 1.0754. That is a whipsaw the filter kept us out of until the data printed.",
+      "Improve tomorrow: Watch the EUR/USD 1.0720s low: a close below it, a retest from underneath and a bearish trigger would grade a short. GBP/USD is near 20-month lows around 1.2845-1.2850, and USD/JPY is near 161.5-161.8 with intervention risk. The BoJ and ECB (Thursday) make JPY and EUR pairs news-heavy this week. This was the seventeenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. The clearest move was EUR/USD's dip to 1.0722 and bounce after PPI, but there are no intraday candles to show whether a rule-based break and retest followed after 6:00am PT, so no R is claimed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels. EUR/USD made a new low near 1.0722 and recovered to about 1.0754 (a possible failed break rather than a clean break and retest), GBP/USD sat near 20-month lows around 1.2845 and USD/JPY stayed near 161.5-161.8. The price data is too thin (no M5/M15 candles, reported levels vary by feed, and the UK jobs result wasn't found) to say whether any pair broke and retested a level by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
