@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T05:00:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "23:00",
+      "currency": "GBP",
+      "event": "UK claimant count, unemployment rate and average earnings (Oct/Nov), already released Mon 11:00pm PT / 07:00 GMT",
+      "impact": "high"
+    },
+    {
+      "time": "02:00",
+      "currency": "EUR",
+      "event": "German & Eurozone ZEW economic sentiment (Dec) (time unconfirmed: most sources 10:00 GMT, one says 13:00 GMT = 5:00am PT)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "PPI m/m and core PPI (November)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "11:00pm PT (Mon) UK jobs data: already out before today's window, so it blocks nothing now; GBP pairs can requalify if a break and retest holds by the rules.",
+    "2:00am PT German/EZ ZEW: blocks new entries on EUR pairs (EUR/USD, EUR/GBP, EUR/JPY and other EUR crosses) until it is released; one source says 5:00am PT, so treat EUR pairs as blocked until 5:00am PT unless the release is confirmed earlier.",
+    "5:30am PT US PPI: blocks new entries on all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until it is released."
+  ],
+  "watchFor": [],
+  "review": null
+}
