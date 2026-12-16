@@ -61,5 +61,18 @@
     "1:45pm PT NZ GDP: blocks new entries on NZD pairs (NZD/USD, AUD/NZD, NZD/JPY and other NZD crosses) before the release; after today's window."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-16T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so no rule was broken. The news filter was set correctly: EUR and GBP pairs were blocked until the flash PMIs, and all USD pairs were blocked until US retail sales (5:30am PT) and the US flash PMIs (6:45am PT).",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA and no trades have been pasted from the Journal. Web reports give headline levels only (and some disagree), with no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Keeping GBP and USD pairs blocked until the data was right. A soft UK CPI print overnight sent GBP/USD below 1.2800, its lowest since April 2025, and reports describe a stronger dollar after US retail sales (headline flat, control group reportedly up 0.7% vs 0.4% expected) with the Dollar Index back near 106.00. Those were fast, news-driven moves before the window that the filter kept us out of.",
+      "Improve tomorrow: Watch GBP/USD around 1.2800 (yesterday's 1.2845-1.2850 floor gave way): a retest of that area from below with a bearish trigger would grade a short. EUR/USD is near or below 1.0750 after weak European PMIs, and USD/JPY is near 162 with intervention risk. Thursday brings the ECB and BoJ, so EUR and JPY pairs will be news-blocked. This was the eighteenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. The clearest move was GBP/USD breaking below 1.2845-1.2850 on the CPI miss, but it happened overnight before the window, and there are no intraday candles to show whether a rule-based retest followed after 6:00am PT, so no R is claimed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels, and the morning was crowded with high-impact data (UK CPI, flash PMIs, US retail sales). GBP/USD broke to a 20-month low below 1.2800, EUR/USD slipped toward 1.0750 and USD/JPY held near 162, but the price data is too thin (no M5/M15 candles, reported levels vary by feed, and some articles were written before the releases) to say whether any pair broke and retested a level by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
