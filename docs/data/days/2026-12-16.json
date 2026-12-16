@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T04:56:19-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "23:00",
+      "currency": "GBP",
+      "event": "UK CPI y/y and core CPI (November), already released Tue 11:00pm PT / 07:00 GMT",
+      "impact": "high"
+    },
+    {
+      "time": "00:30",
+      "currency": "EUR",
+      "event": "German flash manufacturing & services PMI (December) (time unconfirmed: usual 08:30 GMT slot)",
+      "impact": "high"
+    },
+    {
+      "time": "01:00",
+      "currency": "EUR",
+      "event": "Eurozone flash manufacturing & services PMI (December) (time unconfirmed: 09:00 GMT last year)",
+      "impact": "high"
+    },
+    {
+      "time": "01:30",
+      "currency": "GBP",
+      "event": "UK flash manufacturing & services PMI (December) (time unconfirmed: usual 09:30 GMT slot)",
+      "impact": "high"
+    },
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "Retail sales m/m and core retail sales (November)",
+      "impact": "high"
+    },
+    {
+      "time": "06:45",
+      "currency": "USD",
+      "event": "US flash manufacturing & services PMI (December) (time unconfirmed: usual 9:45am ET slot)",
+      "impact": "high"
+    },
+    {
+      "time": "13:45",
+      "currency": "NZD",
+      "event": "NZ GDP q/q (Q3), 10:45am Thu NZ time",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "11:00pm PT (Tue) UK CPI: already out before today's window, so it blocks nothing now; GBP pairs can requalify if a break and retest holds by the rules.",
+    "12:30-1:00am PT German/Eurozone flash PMIs: block new entries on EUR pairs (EUR/USD, EUR/GBP, EUR/JPY and other EUR crosses) until released.",
+    "1:30am PT UK flash PMIs: block new entries on GBP pairs (GBP/USD, EUR/GBP, GBP/JPY and other GBP crosses) until released.",
+    "5:30am PT US retail sales: blocks new entries on all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until released.",
+    "6:45am PT US flash PMIs: keeps all USD pairs blocked until released, so USD pairs can't be entered before 6:45am PT.",
+    "1:45pm PT NZ GDP: blocks new entries on NZD pairs (NZD/USD, AUD/NZD, NZD/JPY and other NZD crosses) before the release; after today's window."
+  ],
+  "watchFor": [],
+  "review": null
+}
