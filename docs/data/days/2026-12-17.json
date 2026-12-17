@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T04:56:12-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    { "time": "04:00", "currency": "GBP", "event": "BoE rate decision, vote split and minutes (12:00 GMT)", "impact": "high" },
+    { "time": "05:15", "currency": "EUR", "event": "ECB rate decision (13:15 GMT)", "impact": "high" },
+    { "time": "05:45", "currency": "EUR", "event": "ECB press conference (Lagarde) and staff projections (13:45 GMT)", "impact": "high" },
+    { "time": "19:00", "currency": "JPY", "event": "BoJ rate decision (time unconfirmed: no fixed time, usually around noon Fri Tokyo / ~03:00 GMT)", "impact": "high" }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "4:00am PT BoE decision: blocks new entries on GBP pairs (GBP/USD, EUR/GBP, GBP/JPY and other GBP crosses) until released.",
+    "5:15am PT ECB decision: blocks new entries on EUR pairs (EUR/USD, EUR/GBP, EUR/JPY and other EUR crosses) until released.",
+    "5:45am PT ECB press conference: keeps EUR pairs blocked until Lagarde has started speaking, so EUR pairs can't be entered before 5:45am PT.",
+    "~7:00pm PT BoJ decision (time unconfirmed): blocks new entries on JPY pairs (USD/JPY, EUR/JPY, GBP/JPY and other JPY crosses) before the release; after today's window."
+  ],
+  "watchFor": [],
+  "review": null
+}
