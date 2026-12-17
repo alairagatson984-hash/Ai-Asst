@@ -45,14 +45,76 @@
     "writtenAt": "2026-12-17T14:25:00-08:00",
     "planVsOutcome": [],
     "mistakes": [
-      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so no rule was broken. The news filter was set correctly: GBP pairs were blocked until the BoE decision (4:00am PT), EUR pairs until the ECB decision and the start of Lagarde's press conference (5:45am PT), and JPY pairs ahead of tonight's BoJ decision.",
-      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA and no trades have been pasted from the Journal. Web reports give headline levels only, and some disagree with each other. There are no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+      "Two trades had no stop loss: GBP/USD SELL at 6:46am and the second USD/CAD SELL at 7:18am. The unplanned USD/CAD BUY at 7:04am also had none. Every trade needs the signal's stop.",
+      "One trade (USD/CAD BUY at 7:04am) was not from the plan or an Opening Range signal, and it lost 7.8 pips.",
+      "USD/CAD T2 was entered twice (7:16am and 7:18am), doubling the risk on one signal. The second entry had no stop.",
+      "Five trades were closed by hand instead of at the stop or the target, against the set-and-forget rule. Two of them (USD/CHF and USD/CAD T1) had no target set at all.",
+      "Three fills were 2.9-4.3 pips worse than the signal (USD/CAD 4.1, EUR/USD 4.3, GBP/USD 2.9). On tight Opening Range stops that's a large part of the risk, and the GBP/USD target was 2.6 pips off the signal's.",
+      "There was no plan setup today (calendar only), so all of this is about Opening Range execution. Price-action notes come from web sources, not OANDA."
     ],
     "lessons": [
-      "Repeat: Blocking GBP and EUR pairs until the central-bank decisions. The BoE surprised with a 5-4 hold at 4.00% when markets had priced a hike, and reports put GBP/USD down from about 1.2783 to 1.2720-1.2730 (a roughly 12-month low) before a partial bounce toward 1.2750. The ECB hiked 25bp to a 2.75% deposit rate as expected, and EUR/USD rose about 0.4% to around 1.0706. Both were fast, news-driven moves before the window that the filter kept us out of.",
-      "Improve tomorrow: Watch GBP/USD around 1.2720-1.2730 (today's post-BoE low) and the 1.2780-1.2815 area above it. A retest of 1.2780-1.2815 from below with a bearish trigger would grade a short, and a close back above 1.2815 would argue against one. EUR/USD is back near 1.0700 after the ECB hike. The BoJ decision tonight (time unconfirmed) keeps JPY pairs blocked until it's out. This was the nineteenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low, so the plan has levels to grade.",
-      "Most profit: With no plan setups, today's plan result was 0R. The clearest move was GBP/USD dropping on the BoE hold, but it happened at 4:00am PT, before the window, and there are no intraday candles to show whether a rule-based retest followed after 6:00am PT, so no R is claimed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+      "Repeat: The 7:16am USD/CAD T2 SELL: entered on the signal with its stop and target and left to run. That's the A-grade execution to copy on every trade. Waiting for the BoE and ECB releases before trading GBP and EUR was also right.",
+      "Improve tomorrow: Put the signal's stop and target on every order before it's sent, and take one entry per signal. No trades outside the plan or the Opening Range, and no closing by hand. All four T1 trades were closed early by hand today; hand-closing happened to lose less than the stops would have, but it isn't the rule and it won't hold over time.",
+      "Most profit: The T2 signals paid today. GBP/USD, AUD/USD and NZD/USD T2 each hit their target for +2R, and USD/JPY T1 hit +2R, while six of seven T1s were stopped. Set and forget on every signal would be about +1R closed (T1 -4R, T2 +5R) with three T2s still open. The actual result was -0.14R, so skipping the no-stop and unplanned trades and taking the T2 signals as given would have made the most."
     ],
-    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels, and the morning had two high-impact central-bank decisions (BoE hold, ECB hike) plus Lagarde's press conference before the window. GBP/USD fell to about a 12-month low near 1.2720-1.2730 and EUR/USD firmed to around 1.0700, but the price data is too thin (no M5/M15 candles, and one source contradicts the others on the ECB rate and the direction of sterling) to say whether any pair broke and retested a level by the rules or what grade it would have been, so no hindsight grade is given."
+    "gradingAudit": "No plan setups were graded today, so the plan grades have nothing to audit; standing aside on a calendar-only, central-bank-heavy morning was right. Execution: 7 trades, 1 A (USD/CAD T2, still open), 2 B, 3 C and 1 not from the plan or ORB. Net -0.14R on the 5 closed trades with a stop, about -10.9 pips over the 6 closed.",
+    "trades": [
+      {
+        "time": "6:41am PT",
+        "trade": "USD/CHF BUY",
+        "source": "Opening Range T1",
+        "grade": "B",
+        "r": 0.09,
+        "note": "Entered with the signal's stop, but with no target set and closed by hand at +0.5 pips instead of leaving it to the stop or the target."
+      },
+      {
+        "time": "6:42am PT",
+        "trade": "USD/CAD BUY",
+        "source": "Opening Range T1",
+        "grade": "B",
+        "r": 0.44,
+        "note": "Correct side and stop, but filled 4.1 pips worse than the signal and with no target set; closed by hand at +1.6 pips."
+      },
+      {
+        "time": "6:45am PT",
+        "trade": "EUR/USD SELL",
+        "source": "Opening Range T1",
+        "grade": "C",
+        "r": -0.42,
+        "note": "Stop and target matched the signal, but the fill was 4.3 pips worse and it was closed by hand at -5.2 pips instead of left to run."
+      },
+      {
+        "time": "6:46am PT",
+        "trade": "GBP/USD SELL",
+        "source": "Opening Range T1",
+        "grade": "C",
+        "r": -0.79,
+        "note": "No stop loss, a fill 2.9 pips worse than the signal and a target 2.6 pips off; closed by hand at -7.1 pips."
+      },
+      {
+        "time": "7:04am PT",
+        "trade": "USD/CAD BUY",
+        "source": "Not from the plan or ORB",
+        "grade": null,
+        "r": null,
+        "note": "Not from any signal, with no stop and no target, taken after the T1 buy was closed; it lost 7.8 pips."
+      },
+      {
+        "time": "7:16am PT",
+        "trade": "USD/CAD SELL",
+        "source": "Opening Range T2",
+        "grade": "A",
+        "r": null,
+        "note": "Followed the T2 signal with its stop and target and left it to run; still open."
+      },
+      {
+        "time": "7:18am PT",
+        "trade": "USD/CAD SELL",
+        "source": "Opening Range T2",
+        "grade": "C",
+        "r": 0.53,
+        "note": "A second entry on the same T2 signal two minutes later, with no stop and no target, doubling the risk; closed by hand at +7.1 pips."
+      }
+    ]
   }
 }
