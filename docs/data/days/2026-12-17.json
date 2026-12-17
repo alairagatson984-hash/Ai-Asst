@@ -6,10 +6,30 @@
     "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
   },
   "calendar": [
-    { "time": "04:00", "currency": "GBP", "event": "BoE rate decision, vote split and minutes (12:00 GMT)", "impact": "high" },
-    { "time": "05:15", "currency": "EUR", "event": "ECB rate decision (13:15 GMT)", "impact": "high" },
-    { "time": "05:45", "currency": "EUR", "event": "ECB press conference (Lagarde) and staff projections (13:45 GMT)", "impact": "high" },
-    { "time": "19:00", "currency": "JPY", "event": "BoJ rate decision (time unconfirmed: no fixed time, usually around noon Fri Tokyo / ~03:00 GMT)", "impact": "high" }
+    {
+      "time": "04:00",
+      "currency": "GBP",
+      "event": "BoE rate decision, vote split and minutes (12:00 GMT)",
+      "impact": "high"
+    },
+    {
+      "time": "05:15",
+      "currency": "EUR",
+      "event": "ECB rate decision (13:15 GMT)",
+      "impact": "high"
+    },
+    {
+      "time": "05:45",
+      "currency": "EUR",
+      "event": "ECB press conference (Lagarde) and staff projections (13:45 GMT)",
+      "impact": "high"
+    },
+    {
+      "time": "19:00",
+      "currency": "JPY",
+      "event": "BoJ rate decision (time unconfirmed: no fixed time, usually around noon Fri Tokyo / ~03:00 GMT)",
+      "impact": "high"
+    }
   ],
   "levels": [],
   "setups": [],
@@ -21,5 +41,18 @@
     "~7:00pm PT BoJ decision (time unconfirmed): blocks new entries on JPY pairs (USD/JPY, EUR/JPY, GBP/JPY and other JPY crosses) before the release; after today's window."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-17T14:25:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so no rule was broken. The news filter was set correctly: GBP pairs were blocked until the BoE decision (4:00am PT), EUR pairs until the ECB decision and the start of Lagarde's press conference (5:45am PT), and JPY pairs ahead of tonight's BoJ decision.",
+      "This review covers price action from web sources, not OANDA fills. The sandbox can't reach OANDA and no trades have been pasted from the Journal. Web reports give headline levels only, and some disagree with each other. There are no M5/M15 candles for 6:00am-2:00pm PT, so no hindsight break and retest can be graded."
+    ],
+    "lessons": [
+      "Repeat: Blocking GBP and EUR pairs until the central-bank decisions. The BoE surprised with a 5-4 hold at 4.00% when markets had priced a hike, and reports put GBP/USD down from about 1.2783 to 1.2720-1.2730 (a roughly 12-month low) before a partial bounce toward 1.2750. The ECB hiked 25bp to a 2.75% deposit rate as expected, and EUR/USD rose about 0.4% to around 1.0706. Both were fast, news-driven moves before the window that the filter kept us out of.",
+      "Improve tomorrow: Watch GBP/USD around 1.2720-1.2730 (today's post-BoE low) and the 1.2780-1.2815 area above it. A retest of 1.2780-1.2815 from below with a bearish trigger would grade a short, and a close back above 1.2815 would argue against one. EUR/USD is back near 1.0700 after the ECB hike. The BoJ decision tonight (time unconfirmed) keeps JPY pairs blocked until it's out. This was the nineteenth calendar-only day in a row: add a chart, or log the Asian range and prior-day high/low, so the plan has levels to grade.",
+      "Most profit: With no plan setups, today's plan result was 0R. The clearest move was GBP/USD dropping on the BoE hold, but it happened at 4:00am PT, before the window, and there are no intraday candles to show whether a rule-based retest followed after 6:00am PT, so no R is claimed. Paste any Opening Range trades from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart and no levels, and the morning had two high-impact central-bank decisions (BoE hold, ECB hike) plus Lagarde's press conference before the window. GBP/USD fell to about a 12-month low near 1.2720-1.2730 and EUR/USD firmed to around 1.0700, but the price data is too thin (no M5/M15 candles, and one source contradicts the others on the ECB rate and the direction of sterling) to say whether any pair broke and retested a level by the rules or what grade it would have been, so no hindsight grade is given."
+  }
 }
