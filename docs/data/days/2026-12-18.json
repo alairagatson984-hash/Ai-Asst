@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T04:58:00-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "05:30",
+      "currency": "CAD",
+      "event": "Retail sales, October (13:30 GMT; time unconfirmed: from one calendar listing, matches StatCan's usual 8:30am ET slot)",
+      "impact": "high"
+    },
+    {
+      "time": "07:00",
+      "currency": "USD",
+      "event": "University of Michigan consumer sentiment and inflation expectations, December (15:00 GMT; time unconfirmed: from one calendar listing)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "5:30am PT Canada retail sales: blocks new entries on CAD pairs (USD/CAD, EUR/CAD, GBP/CAD, CAD/JPY and other CAD crosses) until released.",
+    "7:00am PT UMich sentiment: blocks new entries on USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CAD, USD/CHF, AUD/USD, NZD/USD) until released, which falls inside the trading window."
+  ],
+  "watchFor": [],
+  "review": null
+}
