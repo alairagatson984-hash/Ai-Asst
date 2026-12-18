@@ -27,5 +27,19 @@
     "7:00am PT UMich sentiment: blocks new entries on USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CAD, USD/CHF, AUD/USD, NZD/USD) until released, which falls inside the trading window."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-18T14:20:00-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None from the plan: it was calendar only, with no chart, no levels, no setups and no watchlist, so there was nothing to take or skip.",
+      "This review covers price action only, not actual fills (the sandbox can't reach OANDA). Web price data for today was too thin to judge any intraday break and retest: no dated M15/M5 coverage for 18 Dec turned up, only background from 16-17 Dec (dollar near a 21-month high after hot US PPI, with euro and pound near 18-month lows and USD/JPY near 162). No trades from the Journal have been pasted yet."
+    ],
+    "lessons": [
+      "Repeat: Waiting out the 5:30am Canada retail sales and the 7:00am UMich release before touching CAD and USD pairs. On a news-heavy Friday with no chart, standing aside on the plan was the right call.",
+      "Improve tomorrow: The plan had no levels or watchlist, so there was nothing for the review to check after the fact. Next session, mark at least the Asian range and one H1 level per pair (even without a chart) so a calendar-only day can still be audited. Also confirm the BoJ decision date (one listing put it on Friday the 18th), since a USD/JPY near 162 is prone to big moves around it.",
+      "Most profit: Can't be measured from the plan today: no setups means 0R from the plan by design. If Opening Range trades were taken, paste them with 'Copy trades for review' so they can be scored; based on recent days, taking each ORB signal with its own stop and target as given (set and forget) has paid better than closing by hand."
+    ],
+    "gradingAudit": "No setups or watchlist pairs were graded, so there are no A/B/C grades to audit. With two high-impact releases inside or just before the window and a strong dollar trend into the week's end, having no plan grade was reasonable; whether any pair later gave a valid A or B break and retest can't be confirmed from the thin web data available.",
+    "trades": []
+  }
 }
