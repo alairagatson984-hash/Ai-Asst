@@ -9,7 +9,9 @@
   "levels": [],
   "setups": [],
   "watchlist": [],
-  "newsBlocks": [],
+  "newsBlocks": [
+    "No red-folder events today (Christmas Day, most markets closed). No pairs are blocked; expect very thin liquidity. Tokyo CPI already came out Thursday at 3:30pm PT (core 3.1% vs 3.2% expected)."
+  ],
   "watchFor": [],
   "review": null
 }
