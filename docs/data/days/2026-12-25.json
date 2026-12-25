@@ -13,5 +13,19 @@
     "No red-folder events today (Christmas Day, most markets closed). No pairs are blocked; expect very thin liquidity. Tokyo CPI already came out Thursday at 3:30pm PT (core 3.1% vs 3.2% expected)."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-25T14:16:02-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None. Today's plan was calendar only: no chart, no levels, no setups and no watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web search summaries, not OANDA fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal yet. Coverage dated today was mostly USD/JPY before the 6:00am PT window; nothing usable turned up for 6:00am-2:00pm PT, and there were no M5/M15 candles."
+    ],
+    "lessons": [
+      "Repeat: The holiday was flagged before the window (Christmas Day, most markets closed, very thin liquidity), and the plan didn't force a trade. Tokyo core CPI came in at 3.1% vs 3.2% expected, and early reports still had USD/JPY at about 161.80-161.94, below resistance at 161.98-162.00.",
+      "Improve tomorrow: The next session is Monday 28 Dec, and year-end liquidity is likely to stay thin, so ask for strong displacement and clear follow-through before counting a break. Watch USD/JPY at 162.00: it needs a close above, a retest that holds and a bullish trigger to grade a long, and intervention risk is high up there. Reported support is near 160.75. Log the Asian range and the prior-day high and low, so the review has levels to check. Monday's calendar couldn't be confirmed, so check it before the window.",
+      "Most profit: With no plan setups, the plan result was 0R. There is no price data from the window to show a missed move, so no R is claimed. If you took any Opening Range trades, paste them from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups or watchlist pairs were graded today, so there are no A, B or C grades to audit. Standing aside on the plan was right: there was no chart, no levels and very little liquidity. USD/JPY was reported stalling below 162.00 before the window. The data is too thin to say whether any pair broke and retested a level after 6:00am PT, so no hindsight grade is given.",
+    "trades": []
+  }
 }
