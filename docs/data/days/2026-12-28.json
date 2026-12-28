@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T04:56:09-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "No red-folder events found today, so no pairs are blocked. Expect thin year-end liquidity (London is closed for a bank holiday).",
+    "Not counted as red-folder: US goods trade balance and wholesale inventories at 5:30am PT. Previews call them second-tier, but the live Forex Factory rating couldn't be checked, so glance at it before trading USD pairs."
+  ],
+  "watchFor": [],
+  "review": null
+}
