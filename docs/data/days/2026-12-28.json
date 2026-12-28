@@ -14,5 +14,19 @@
     "Not counted as red-folder: US goods trade balance and wholesale inventories at 5:30am PT. Previews call them second-tier, but the live Forex Factory rating couldn't be checked, so glance at it before trading USD pairs."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-28T14:16:17-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None from the plan: it was calendar only, with no chart, levels, setups or watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web search summaries, not actual fills. The sandbox can't reach OANDA, no M5/M15 candles were available, and no trades have been pasted from the Journal yet."
+    ],
+    "lessons": [
+      "Repeat: The plan flagged thin year-end liquidity and the 5:30am PT US goods trade report before the window, and didn't force a trade without a chart. The report was a clear miss (deficit reported at 162.7B vs 147.2B expected), yet the dollar still rose against all the majors on the day, so the data alone was not a direction signal.",
+      "Improve tomorrow: Put levels in the plan. Friday's review named USD/JPY 162.00 as the level to watch, but today's plan had no levels or watchlist. Price was already above it before the window (about 162.58 reported at the London open) and was last reported near 162.71. For tomorrow, watch whether 162.00 holds as support on any pullback, and remember that intervention risk is high up here. Calendar to confirm: US consumer confidence on Tuesday, listed for 7:00am PT (inside the window), and FOMC minutes on Wednesday at 11:00am PT.",
+      "Most profit: With no plan setups, the plan result was 0R. USD/JPY was the biggest reported mover among the pairs checked (about +0.5%), but the reports put its break of 162.00 before 6:00am PT and none shows a retest, so no missed R is claimed. If you took any Opening Range trades, paste them from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups or watchlist pairs were graded, so there are no A, B or C grades to audit. Standing aside on the plan was right by the rules: there was no chart and no marked level. USD/JPY did move above 162.00, but the data is too thin to check the close, displacement, M5 structure, EMA/RSI or candle trigger, and no retest was reported, so it gets no hindsight grade. EUR/USD was reported near 1.0666-1.0674 and GBP/USD near 1.2767 later in the day, with no intraday detail to judge a break and retest. The other four majors can't be judged either.",
+    "trades": []
+  }
 }
