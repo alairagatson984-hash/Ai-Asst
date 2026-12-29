@@ -16,5 +16,19 @@
     "Heads-up for tomorrow (Wed Dec 30): FOMC minutes at 11:00am PT."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-29T14:16:42-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None from the plan: it was calendar only, with no chart, levels, setups or watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web search summaries, not actual fills. The sandbox can't reach OANDA, no M5/M15 candles were available, and no trades have been pasted from the Journal yet. Times are taken from article timestamps, so they are approximate."
+    ],
+    "lessons": [
+      "Repeat: The plan flagged thin year-end liquidity and didn't force a trade without a chart. It also caught that US consumer confidence was already out, while some previews still listed it for today.",
+      "Improve tomorrow: Put the obvious levels in the plan. EUR/USD's 21-month low near 1.0660 was in news coverage before the window, but the plan had no levels, so the day's main break wasn't on the watchlist. For Wednesday, watch 1.0660 (and 1.0650) as possible resistance on a pullback, with today's reported low of 1.0621 as support below; GBP/USD's reported low of 1.2728; and USD/JPY just under 163.00, where intervention risk is high. Chicago PMI is listed for 6:45am PT, and FOMC minutes are at 11:00am PT, so the news filter applies to USD pairs before the minutes.",
+      "Most profit: With no plan setups, the plan result was 0R. EUR/USD short was the clearest move found: about 40 pips from 1.0660 to the reported low of 1.0621. No retest was reported, so no missed R is claimed. If you took any Opening Range trades, paste them from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups or watchlist pairs were graded, so there are no A, B or C grades to audit. Standing aside on the plan was right by the rules: there was no chart and no marked level. EUR/USD did break support during the window: it was quoted near 1.0669 at about 6:30am PT, reported below 1.0650 at about 8:37am PT, and at a new 2026 low of 1.0621 by about 12:40pm PT. The candle closes, displacement, M5 structure, EMA/RSI, retest and trigger can't be checked, so it gets no hindsight grade; without a confirmed retest and trigger it could not be better than a C. GBP/USD was reported down to 1.2728 from about 1.2770, but sources disagree on whether that was a new yearly low, and the time of the move is unknown. USD/JPY was reported around 162.80 before the window, with nothing found for the window itself. No reliable prices for today turned up for USD/CHF, AUD/USD, USD/CAD or NZD/USD, so those can't be judged.",
+    "trades": []
+  }
 }
