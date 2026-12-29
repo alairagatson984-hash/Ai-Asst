@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T04:56:01-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "No red-folder events found today, so no pairs are blocked. Expect thin year-end liquidity.",
+    "US consumer confidence is not due today: some calendars still list it for 7:00am PT, but the Conference Board already released December's report on Dec 22.",
+    "Not counted as red-folder: US Case-Shiller home prices at 6:00am PT (second-tier). The live Forex Factory rating couldn't be checked, so glance at it before trading USD pairs.",
+    "Heads-up for tomorrow (Wed Dec 30): FOMC minutes at 11:00am PT."
+  ],
+  "watchFor": [],
+  "review": null
+}
