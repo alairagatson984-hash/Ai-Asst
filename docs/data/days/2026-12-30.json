@@ -27,5 +27,19 @@
     "11:00am PT FOMC minutes: blocks all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until the release. All 7 majors include USD, so new entries stay blocked until then; setups still expire at 2:00pm PT."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-30T14:16:27-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None from the plan: it was calendar only, with no chart, levels, setups or watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web search summaries, not actual fills. The sandbox can't reach OANDA, no M5/M15 candles were available, and no trades have been pasted from the Journal yet. Most times come from article timestamps, so they are approximate."
+    ],
+    "lessons": [
+      "Repeat: The plan had both US events right and blocked all 7 majors until the 11:00am PT FOMC minutes. Chicago PMI was a clear miss (53.9 vs about 56 expected), and EUR/USD was reported back up at 1.0616 by about 7:00am PT after touching 1.0595. The minutes then read as pointing to more hikes, and the euro was back near 1.0600 and the pound near 1.2700. The PMI miss alone was not a lasting direction signal.",
+      "Improve tomorrow: Carry the previous review's levels into the plan. Tuesday's review named 1.0621 on EUR/USD and 1.2728 on GBP/USD as support; both gave way today, but neither was in the plan. For Thursday, watch EUR/USD 1.0595-1.0600, GBP/USD 1.2700, and USD/JPY 162.00 as support after today's reported low near 162.04. US jobless claims are listed for 5:30am PT, just before the window. It is New Year's Eve, so expect very thin trading, and check OANDA's holiday hours.",
+      "Most profit: With no plan setups, the plan result was 0R. No move found today came with a confirmed retest, so no missed R is claimed. The Opening Range tab doesn't apply the news filter, and its default trade-1 cutoff is 11:00am PT, so under today's plan any trade-1 signal before the minutes was in the blocked period. If you took any trades, paste them from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups or watchlist pairs were graded, so there are no A, B or C grades to audit. Standing aside on the plan was right by the rules: there was no chart or marked level, and every major was blocked until 11:00am PT. EUR/USD traded below Tuesday's 1.0621 low, touched 1.0595, bounced to about 1.0616 by 7:00am PT, and was near 1.0600 again after the minutes. GBP/USD broke 1.2728 and was reported near 1.2700 after the minutes. Whether either break and retest passed the rules can't be checked: candle closes, displacement, M5 structure, EMA/RSI and the trigger are all unknown, so neither gets a hindsight grade. USD/JPY dropped abruptly from about 162.79 to 162.04, then recovered to around 162.25-162.50; the time of that drop wasn't found. AUD/USD was quoted near 0.6480 before the window only. No reliable prices for today turned up for USD/CHF, USD/CAD or NZD/USD, so those can't be judged.",
+    "trades": []
+  }
 }
