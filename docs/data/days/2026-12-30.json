@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T04:56:17-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "06:45",
+      "currency": "USD",
+      "event": "Chicago PMI (impact disputed: some sources rate it high, others don't)",
+      "impact": "high"
+    },
+    {
+      "time": "11:00",
+      "currency": "USD",
+      "event": "FOMC Meeting Minutes (December meeting)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "6:45am PT Chicago PMI (impact disputed): blocks all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until the release. Treated as red-folder to be safe.",
+    "11:00am PT FOMC minutes: blocks all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until the release. All 7 majors include USD, so new entries stay blocked until then; setups still expire at 2:00pm PT."
+  ],
+  "watchFor": [],
+  "review": null
+}
