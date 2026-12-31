@@ -20,5 +20,19 @@
     "5:30am PT US jobless claims: blocks all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until the release. It is out before the 6:00am PT window opens."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2026-12-31T14:16:35-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None from the plan: it was calendar only, with no chart, levels, setups or watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web search summaries, not actual fills. The sandbox can't reach OANDA, no M5/M15 candles were available, and no trades have been pasted from the Journal yet. Times come from article and quote timestamps, so they are approximate."
+    ],
+    "lessons": [
+      "Repeat: The plan had the one US event right. Jobless claims came out at 5:30am PT (188K vs about 190K expected), before the 6:00am PT window, so the news block had cleared by the open.",
+      "Improve tomorrow: Carry the previous review's levels into the plan. Wednesday's review named EUR/USD 1.0595-1.0600, GBP/USD 1.2700 and USD/JPY 162.00, but today's plan again had no levels. Friday Jan 1 is New Year's Day, so expect little or no normal trading and check OANDA's holiday hours. For the next full session (Monday Jan 4), watch EUR/USD 1.0574 as possible resistance on a pullback, with the reported low near 1.0544 as support; GBP/USD 1.2661 as support; USD/JPY 162.00 as support, with intervention risk; and USD/CAD 1.4450 as resistance. Most calendars put ISM manufacturing on Tuesday Jan 5 at 7:00am PT, but some say Monday, so confirm the date.",
+      "Most profit: With no plan setups, the plan result was 0R. EUR/USD short was the clearest move found: about 30 pips from the overnight low of 1.0574 to a reported low near 1.0544. No retest was reported, so no missed R is claimed. If you took any Opening Range trades, paste them from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups or watchlist pairs were graded, so there are no A, B or C grades to audit. Standing aside on the plan was right by the rules: there was no chart and no marked level. EUR/USD hit 1.0574 overnight, was back near 1.0590 by about 3:40am PT, and was still quoted at 1.0588 around the window open. One lower-quality quote page then showed 1.0547 at about 11:00am PT, with a day low of 1.0544; a second quote page showed a similar price, so the overnight low probably broke during the window. The candle closes, displacement, M5 structure, EMA/RSI, retest and trigger can't be checked, so it gets no hindsight grade; without a confirmed retest and trigger it could not be better than a C. GBP/USD fell to 1.2661 in the European session and recovered to just above 1.2700, so that break of 1.2700 did not hold; nothing was found for later in the window. USD/JPY was quoted around 162.25-162.75, and no break of 162.00 was found. Only single snapshots turned up for USD/CHF (0.8714 at about 7:24am PT), NZD/USD (0.5335 at about 6:37am PT), USD/CAD (1.4430 at about 3:00am PT) and AUD/USD (just below 0.6500 overnight), so those can't be judged.",
+    "trades": []
+  }
 }
