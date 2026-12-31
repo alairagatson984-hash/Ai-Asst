@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T04:56:04-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [
+    {
+      "time": "05:30",
+      "currency": "USD",
+      "event": "Initial Jobless Claims (high on some calendars, medium on others)",
+      "impact": "high"
+    }
+  ],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "5:30am PT US jobless claims: blocks all USD pairs (EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD) until the release. It is out before the 6:00am PT window opens."
+  ],
+  "watchFor": [],
+  "review": null
+}
