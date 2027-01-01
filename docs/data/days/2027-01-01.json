@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T04:55:52-08:00",
+  "verdict": {
+    "headline": "Calendar only",
+    "reason": "No chart today. The calendar below drives the news filter; use the Opening Range tab for today's signals."
+  },
+  "calendar": [],
+  "levels": [],
+  "setups": [],
+  "watchlist": [],
+  "newsBlocks": [
+    "No red-folder events today (New Year's Day, global markets closed). No pairs are blocked; expect little or no normal trading and very thin liquidity."
+  ],
+  "watchFor": [],
+  "review": null
+}
