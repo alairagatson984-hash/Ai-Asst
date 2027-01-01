@@ -13,5 +13,19 @@
     "No red-folder events today (New Year's Day, global markets closed). No pairs are blocked; expect little or no normal trading and very thin liquidity."
   ],
   "watchFor": [],
-  "review": null
+  "review": {
+    "writtenAt": "2027-01-01T14:16:22-08:00",
+    "planVsOutcome": [],
+    "mistakes": [
+      "None from the plan: it was calendar only, with no chart, levels, setups or watchlist, so there was nothing to break by the rules.",
+      "This review covers price action from web search summaries, not actual fills. The sandbox can't reach OANDA, and no trades have been pasted from the Journal yet. No usable prices dated to today's 6:00am-2:00pm PT window turned up, which fits a market holiday."
+    ],
+    "lessons": [
+      "Repeat: The plan flagged New Year's Day before the window and didn't force a trade. Most sources list spot forex as closed today, and a 22 Dec OANDA Japan notice reportedly says all its instruments, including FX, are closed on Jan 1. Hours for other OANDA regions couldn't be confirmed.",
+      "Improve tomorrow: The next session is Monday Jan 4. Mark fresh levels before the window, because the plan has had none for two days. Reported 2026 closes to start from (one table, not checked against OANDA): EUR/USD 1.0540, GBP/USD 1.2670, USD/JPY 162.97, USD/CHF 0.8743, AUD/USD 0.6474, USD/CAD 1.4469, NZD/USD 0.5314. EUR/USD closed below Thursday's 1.0574 level, so watch 1.0574 as resistance on a pullback. USD/CAD closed above 1.4450, so watch whether a retest of it holds as support. USD/JPY is above 162.00, with intervention risk. Expect possible gaps and wide spreads at the reopen. Most calendars put ISM manufacturing on Tuesday Jan 5 at 7:00am PT, inside the window, with German CPI the same day (times conflict), and US payrolls on Friday Jan 8 at 5:30am PT. Confirm these in the morning calendar.",
+      "Most profit: With no plan setups, the plan result was 0R. No missed move was found, so no missed R is claimed. If you have any Opening Range trades to log, paste them from the Journal and this will be updated with real R."
+    ],
+    "gradingAudit": "No setups or watchlist pairs were graded, so there are no A, B or C grades to audit. Standing aside was right: it was a market holiday, with no chart and no marked level. There is no price data from the window, so whether any pair broke and retested a level can't be judged and no hindsight grade is given. The year-end closes show EUR/USD below 1.0574 and USD/CAD above 1.4450, but those are closing prices only: with no candles, retest or trigger to check, neither counts as a setup.",
+    "trades": []
+  }
 }
